@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: my-portfolio-harish.vercel.app/sitemap.xml
